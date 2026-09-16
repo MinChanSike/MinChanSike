@@ -56,7 +56,6 @@ I am open to remote or flexible part-time software engineering opportunities whe
 ---
 
 <br />
-<br />
 <div align="center">
   <h2>Let's Connect</h2>
 </div>
