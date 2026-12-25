@@ -24,7 +24,6 @@
 
 </div>
 
----
 
 ## About Me
 
@@ -34,26 +33,24 @@ My work has taken me through lead and senior engineering roles in Singapore and 
 
 I enjoy turning complex operational requirements into software that is clear to use, reliable in production, and maintainable for the teams that inherit it. I care about architecture, implementation quality, testing, mentoring, and the practical details that make delivery work outside the happy path.
 
-I am open to remote or flexible part-time software engineering opportunities where I can contribute full-stack depth, product judgment, and technical leadership.
+I am open to remote or flexible part-time software engineering opportunities where I can contribute full-stack depth and product judgment.
 
----
 
-### Quick Facts
+#### Quick Facts
 
 - Location: Auckland, New Zealand
 - Experience: Senior engineering work across Singapore and Myanmar
 - Current role focus: Full-stack software engineer
 - Certification: Certified Kubernetes Application Developer (CKAD)
 
----
+
 
 ## Tech Stack
 
 | Frontend                                                                                                                    | Backend                                                                                                     | Real-Time and Media                                                                        | Cloud and Delivery                                                                | Data and GIS                                                                                        |
 | --------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------ | --------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------- |
-| React, React Native, Next.js, TypeScript, Astro, Blazor, WPF, Windows Forms, Telerik UI, Material UI, Hero UI, Tailwind CSS | C#, .NET, ASP.NET MVC, Entity Framework, Dapper, LINQ, OpenAPI, RESTful, JWT, OAuth, Event-Driven, DDD, TDD | SignalR, WebSocket, Server-Sent Events, WebRTC, RTSP, RTMP, HLS, MPEG TS, FFmpeg, TCP, UDP | Docker, Kubernetes, Azure,Bitbucket, Bamboo, GitLab, GitHub Actions, CI/CD, Agile | GIS, MySQL, PostgreSQL, SQLite, Redis, MongoDB, ArcGIS Server, GeoServer, OpenLayers, Leaflet, QGIS |
+| React, React Native, Next.js, TypeScript, Astro, Blazor, WPF, Windows Forms, Telerik UI, Material UI, Hero UI, Tailwind CSS | C#, .NET, ASP.NET MVC, Entity Framework, Dapper, LINQ, OpenAPI, RESTful, JWT, OAuth, Event-Driven, DDD, TDD | SignalR, WebSocket, Server-Sent Events, WebRTC, RTSP, RTMP, HLS, MPEG TS, FFmpeg, TCP, UDP | Docker, Kubernetes, Azure, Bitbucket, Bamboo, GitLab, GitHub Actions, CI/CD, Agile | MSSQL, MySQL, PostgreSQL, SQLite, Redis, MongoDB, ArcGIS Server, GeoServer, QGIS, OpenLayers, Leaflet |
 
----
 
 <br />
 <div align="center">
